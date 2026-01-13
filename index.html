@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Security Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Password Security Tool</h1>
+        
+        <section class="checker-section">
+            <h2>Check Password Strength</h2>
+            <input type="password" id="passwordInput" placeholder="Enter password to check">
+            <div class="strength-meter">
+            <div class="strength-meter-fill" data-strength="0"></div>
+            </div>
+
+            <div id="strengthMeter"></div>
+            <div id="strengthResult"></div>
+            <div id="feedback"></div>
+        </section>
+        
+        <hr>
+        
+        <section class="generator-section">
+            <h2>Generate Secure Password</h2>
+            <label>
+                Length: 
+                <input type="number" id="lengthInput" value="12" min="8" max="32">
+            </label>
+            <div class = "options">
+                <label>
+                    <input type="checkbox" id ="includeUppercase" checked>
+                    Uppercase(A-Z)
+                </label>
+                <label>
+                    <input type="checkbox" id ="includeLowercase" checked>
+                    Lowercase(a-z)
+                </label>
+                <label>
+                    <input type="checkbox" id ="includeNumbers" checked>
+                    Numbers(0-9)
+                </label>
+                <label>
+                    <input type="checkbox" id ="includeSymbols" checked>
+                    Symbols(!@#$%^&*)
+                </label>
+            </div>
+            
+            <button onclick="generatePassword()">Generate Password</button>
+            <div id="generatedPassword"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+}
+.strength-meter {
+    height: 10px;
+    background-color: lightgray;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.strength-meter-fill {
+    height: 100%;
+    width: 0%;  /* starts at 0, will grow with password strength */
+    background-color: red;
+    border-radius: 5px;
+}
+
+/* TODO: Add your styles for:
+   - strength meter
+   - buttons
+   - feedback messages
+   - colors for weak/strong passwords
+*/
